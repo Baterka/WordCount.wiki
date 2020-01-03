@@ -1,1 +1,1 @@
-Welcome to the WordCount wiki!
+# [Speed measurement](https://github.com/Baterka/WordCount/wiki/Speed-measurement)
