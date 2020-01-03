@@ -1,12 +1,4 @@
-## Build
-```bash
-git clone https://github.com/Baterka/WordCount.git
-cd WordCount
-mkdir Release
-cd Release
-cmake -DCMAKE_BUILD_TYPE=Release ..
-make
-```
+Creates dictionary of words (or n-grams) contained in input files and counts their frequency.
 
 ## Usage
 `./WordCount <FILES> [params]`
