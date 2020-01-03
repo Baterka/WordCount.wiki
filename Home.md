@@ -1,1 +1,4 @@
-# [Speed measurement](https://github.com/Baterka/WordCount/wiki/Speed-measurement)
+- [Speed measurement](https://github.com/Baterka/WordCount/wiki/Speed-measurement)
+- [Speed measurement](https://github.com/Baterka/WordCount/wiki/Speed-measurement)
+- [Speed measurement](https://github.com/Baterka/WordCount/wiki/Speed-measurement)
+- [Speed measurement](https://github.com/Baterka/WordCount/wiki/Speed-measurement)
