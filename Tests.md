@@ -1,5 +1,5 @@
-### WIP
-Unit tests for both `WordCount` and `Generator`.
+### !WIP!
+`WordCount` and `Generator`.
 
 ## Usage
 `./Tests`
